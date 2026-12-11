@@ -179,6 +179,7 @@
     .cards{grid-template-columns:1fr 1fr}
     .gallery{grid-template-columns:1fr 1fr}
     .prices{grid-template-columns:1fr 1fr}
+    .prices .price-card:last-child{grid-column:1/-1}
     .buy-actions .btn{width:auto}
   }
   @media (min-width:900px){
@@ -193,6 +194,8 @@
     .buy .wrap{grid-template-columns:1fr 1fr;align-items:start;gap:16px;padding-top:24px;padding-bottom:24px}
     .buy{padding:56px 0}
     .gallery{grid-template-columns:1fr 1fr;gap:20px}
+    .prices{grid-template-columns:repeat(3,1fr)}
+    .prices .price-card:last-child{grid-column:auto}
     .hero-figure img{max-width:420px;margin-inline:auto}
   }
 
@@ -220,7 +223,7 @@
     display:flex;align-items:center;justify-content:center;
   }
   .outside{margin:0;font-size:14px;color:rgba(244,236,220,.7);border-top:1px solid rgba(201,163,74,.22);padding-top:14px}
-  @media (min-width:640px){ .price-pair{grid-template-columns:1fr 1fr;gap:20px} }
+  @media (min-width:640px){ .price-pair{grid-template-columns:repeat(3,1fr);gap:14px} }
 </style>
 </head>
 <body>
@@ -373,6 +376,16 @@
         <p>تدفع مرة واحدة وتحتفظ بالملفات، وتستخدمها في رمضان هذا وما بعده. السعر بالجنيه المصري، ومن خارج مصر بالدولار على نفس الواتساب.</p>
       </div>
       <div class="prices">
+        <div class="price-card">
+          <h3>جدول واحد مخصص باسم مسجدك</h3>
+          <p class="amount">250 <small>ج.م · مرة واحدة</small></p>
+          <ul>
+            <li>تصميم واحد تختاره من الاثني عشر</li>
+            <li>اسم مسجدك وأسماء الأئمة مكتوبة داخل التصميم</li>
+            <li>ملف PDF جاهز للطباعة A4، وصورة PNG</li>
+            <li>يوصلك على واتساب خلال يوم</li>
+          </ul>
+        </div>
         <div class="price-card featured">
           <h3>الحزمة الأساسية</h3>
           <p class="amount">650 <small>ج.م · مرة واحدة</small></p>
@@ -438,6 +451,10 @@
       <div class="buy-box">
         <div class="price-pair">
           <div>
+            <span class="amount">250 <small>ج.م</small></span>
+            <span class="pair-label">جدول واحد مخصص باسم مسجدك</span>
+          </div>
+          <div>
             <span class="amount">650 <small>ج.م</small></span>
             <span class="pair-label">الحزمة الأساسية</span>
           </div>
@@ -482,3 +499,4 @@
 
 </body>
 </html>
+
